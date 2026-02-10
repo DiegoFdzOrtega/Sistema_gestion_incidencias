@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="estilo.xsl"?>
+<!DOCTYPE sistema_reportes [
+  <!ELEMENT sistema_reportes (ticket+)>
+  <!ELEMENT ticket (cliente, correo, fecha, prioridad, contenido)>
+  <!ATTLIST ticket id ID #REQUIRED>
+  <!ELEMENT cliente (#PCDATA)>
+  <!ELEMENT correo (#PCDATA)>
+  <!ELEMENT fecha (#PCDATA)>
+  <!ELEMENT prioridad (#PCDATA)>
+  <!ATTLIST prioridad nivel (1|2|3) "1">
+  <!ELEMENT contenido (#PCDATA)>
+]>
+<sistema_reportes>
+    <ticket id="T201">
+        <cliente>Diego_99</cliente>
+        <correo>diego@apex.com</correo>
+        <fecha>2026-02-10</fecha>
+        <prioridad nivel="3">CRITICA</prioridad>
+        <contenido>Fallo en servidor de pagos</contenido>
+    </ticket>
+    <ticket id="T202">
+        <cliente>Apex_Player</cliente>
+        <correo>pro@apex.com</correo>
+        <fecha>2026-02-11</fecha>
+        <prioridad nivel="1">BAJA</prioridad>
+        <contenido>Duda sobre tallas de camisetas</contenido>
+    </ticket>
+</sistema_reportes>

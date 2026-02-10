@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Apex Shop News</title>
+    <link>https://tienda-apex.com</link>
+    <description>Novedades y Stock</description>
+    <item>
+      <title>Nueva Skin Neón</title>
+      <link>https://tienda-apex.com/skin</link>
+      <description>Edición limitada disponible ya.</description>
+      <pubDate>Tue, 10 Feb 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

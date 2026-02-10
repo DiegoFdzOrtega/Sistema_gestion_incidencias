@@ -1,0 +1,20 @@
+{
+  "tienda": "Apex Shop",
+  "version": 1.1,
+  "reportes": [
+    {
+      "id": "TX-2001",
+      "usuario": "Diego_99",
+      "prioridad": "CRITICA",
+      "mensaje": "Error en el pago de los sacos",
+      "resuelto": false
+    },
+    {
+      "id": "TX-2002",
+      "usuario": "Apex_Player",
+      "prioridad": "BAJA",
+      "mensaje": "Consulta sobre stock de neón",
+      "resuelto": true
+    }
+  ]
+}
